@@ -1,1 +1,1 @@
-zaobao.xml
+hackernews.xml
