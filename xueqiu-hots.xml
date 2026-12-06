@@ -4,12 +4,33 @@
         <title>雪球热帖</title>
         <link>https://xueqiu.com/</link>
         <description>雪球每日热门帖子</description>
-        <lastBuildDate>Sun, 06 Dec 2026 16:40:43 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 17:40:48 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>https://github.com/jpmonette/feed</generator>
         <language>zh-CN</language>
         <atom:link href="https://aar0u.github.io/feed-nodejs/xueqiu-hots.xml" rel="self" type="application/rss+xml"/>
         <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+        <item>
+            <title><![CDATA[GPU两万卡训练订单落地！摩尔线程的卡位之道]]></title>
+            <link>https://xueqiu.com/6056806984/420034668</link>
+            <guid isPermaLink="false">https://xueqiu.com/6056806984/420034668</guid>
+            <pubDate>Sun, 06 Dec 2026 16:02:58 GMT</pubDate>
+            <content:encoded><![CDATA[12月6日晚，摩尔线程披露，MTT S5000首次在单体智算集群层面实现20,000卡交付，目前该智算集群已全部上架并点亮，主要用于大模型训练，并可支持模型推理等任务。<br>就在公告前一天，国泰海通把摩尔2027年的营收预测从8月的57.46亿元提高到123.20亿元。中信建投（12月6日）预计摩尔线程2027年营收...]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[【买消费就是养猪：消费熊了6年，该起来了】消费2021~2023，就已经回到了合理低估位置2024~2026，被压到了极限低估位置，消费的股息率普遍在4%以上；…]]></title>
+            <link>https://xueqiu.com/3321725647/420010487</link>
+            <guid isPermaLink="false">https://xueqiu.com/3321725647/420010487</guid>
+            <pubDate>Sun, 06 Dec 2026 07:18:01 GMT</pubDate>
+            <content:encoded><![CDATA[【买消费就是养猪：消费熊了6年，该起来了】<br>消费2021~2023，就已经回到了合理低估位置<br>2024~2026，被压到了极限低估位置，消费的股息率普遍在4%以上；<br>从时间上，从估值上，从跌幅上，都已经透透的了<br>现阶段，买入、持有消费，用3年的时间来看，不会吃亏<br>用10年的时间来看，...]]></content:encoded>
+        </item>
+        <item>
+            <title><![CDATA[$阿里巴巴-W(09988)$ 阿里、腾讯、字节三家 AI 资本开支都很巨大，未来都会面临巨大的折旧压力。虽然阿里自身现金流相比腾讯、字节要逊色一筹，但是阿里A…]]></title>
+            <link>https://xueqiu.com/9958283689/420008529</link>
+            <guid isPermaLink="false">https://xueqiu.com/9958283689/420008529</guid>
+            <pubDate>Sun, 06 Dec 2026 06:29:41 GMT</pubDate>
+            <content:encoded><![CDATA[<a href="https://xueqiu.com/S/09988" target="_blank">$阿里巴巴-W(09988)$</a> 阿里、腾讯、字节三家 AI 资本开支都很巨大，未来都会面临巨大的折旧压力。虽然阿里自身现金流相比腾讯、字节要逊色一筹，但是阿里AI投资的确定性会更强一些，随着时间推移，阿里的现金流的压力反而会持续减负。<br>阿里大部分的资本开支流向了云基础设施领域，这个是可以规...]]></content:encoded>
+        </item>
         <item>
             <title><![CDATA[$科创50(SH000688)$ $上证指数(SH000001)$这两天吹国产链的卖方报告非常多，主要是设备材料方面和晶圆代工方面，以及H系的昇腾链。这个位置吹…]]></title>
             <link>https://xueqiu.com/8104263687/420016992</link>
@@ -688,27 +709,6 @@
             <guid isPermaLink="false">https://xueqiu.com/4276513245/420005401</guid>
             <pubDate>Sun, 06 Dec 2026 05:06:40 GMT</pubDate>
             <content:encoded><![CDATA[一方面是难以持续，价值越来越低；另一方面在于，蒸馏会让团队无法获得连贯、完整的方法论和经验，很难做出创新成果。Seed内部讨论过蒸馏：如果想在几个月内快速发布能力比较强的模型，蒸馏是最容易的选择；但AGI的发展还在序幕阶段，如果选择走捷径拿结果，会带来长期问题，最终决定不做。<br>近...]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[回复@老吳酿股: 当下看，2800亿的五粮液，也是个破产价。2800亿的市值，刨掉账上1100多亿的现金，相当于1700亿，买了五粮液这个牌子，三万多囗窖池，2…]]></title>
-            <link>https://xueqiu.com/7436165165/420004045</link>
-            <guid isPermaLink="false">https://xueqiu.com/7436165165/420004045</guid>
-            <pubDate>Sun, 06 Dec 2026 04:31:35 GMT</pubDate>
-            <content:encoded><![CDATA[回复<a href="https://xueqiu.com/n/%E8%80%81%E5%90%B3%E9%85%BF%E8%82%A1" target="_blank">@老吳酿股</a>: 当下看，2800亿的五粮液，也是个破产价。<br>2800亿的市值，刨掉账上1100多亿的现金，相当于1700亿，买了五粮液这个牌子，三万多囗窖池，20万吨浓香酒产能，20多万吨基酒，200多亿的存货，以及厂房、土地和大几十亿的在建工程。<br>窖池规模总量：公司拥有3.2万余口窖池。另有数...<br><blockquote>茅台现在1.6万亿的市值，就是清算价。<br>30万吨基酒，30多个酿酒车间，近万个成熟酒窖，近二千亿现金，就值这个价钱。(系列酒车间、窖池，2万吨核心区在建工程赠送)<br>这没算品牌商誉、成熟酒师这些。<br>现在卖茅台，相当于杀鸡吃肉，但杀的是一只未来可以下很多蛋的鸡。<br>1.6万亿的茅台，就是市场送的一份礼物，只是包装上写着“危险"二字…<p><a href="https://xueqiu.com/7436165165/389293751">查看原帖</a></p></blockquote>]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[对抄底的一点微思考：1，打个比方，小孩的成绩慢慢滑落，当滑落到一定程度，小孩会有种知耻后勇的感觉，这样小孩的自我驱动力就上来了，所以我们要观察小孩是那种底色不错…]]></title>
-            <link>https://xueqiu.com/1143179207/420003674</link>
-            <guid isPermaLink="false">https://xueqiu.com/1143179207/420003674</guid>
-            <pubDate>Sun, 06 Dec 2026 04:22:09 GMT</pubDate>
-            <content:encoded><![CDATA[对抄底的一点微思考：<br>1，打个比方，小孩的成绩慢慢滑落，当滑落到一定程度，小孩会有种知耻后勇的感觉，这样小孩的自我驱动力就上来了，所以我们要观察小孩是那种底色不错的，还是赖皮不怕开水烫的。选择抄底的标的很重要，像2x, mstr，这些自带市场杠杆的不要，像aaoi, coreweave，自带显著...]]></content:encoded>
-        </item>
-        <item>
-            <title><![CDATA[我们可能是人类历史上极其幸运的一代人我们正在亲历的，不仅仅是一场人工智能革命，而是多场具有文明级意义的技术革命在同一个历史时期集中爆发，并且开始相互融合、相互强…]]></title>
-            <link>https://xueqiu.com/1333903283/420003136</link>
-            <guid isPermaLink="false">https://xueqiu.com/1333903283/420003136</guid>
-            <pubDate>Sun, 06 Dec 2026 04:08:49 GMT</pubDate>
-            <content:encoded><![CDATA[我们可能是人类历史上极其幸运的一代人<br>我们正在亲历的，不仅仅是一场人工智能革命，而是多场具有文明级意义的技术革命在同一个历史时期集中爆发，并且开始相互融合、相互强化、递归加速。<br>第一场是信息技术革命。<br>从PC、互联网，到智能手机、移动互联网，再到云计算。短短几十年，人...]]></content:encoded>
         </item>
     </channel>
 </rss>
